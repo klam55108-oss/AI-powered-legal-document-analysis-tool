@@ -182,7 +182,3 @@ const { data, isLoading, error } = useQuery(
 | `/regulations/jurisdictions/list` | GET | Supported jurisdictions | ✅ Live |
 
 ---
-
----
-
-*Made with 💙 using IBM Watson X.ai technology*
